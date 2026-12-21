@@ -1,0 +1,216 @@
+{
+  "title": "Qodora Arena 456 - Season 1 + Season 2 game draft data (original implementation)",
+  "general": {
+    "players": 456,
+    "identity": "player number",
+    "prize_per_elimination_won": 100000000,
+    "max_prize_won": 45600000000,
+    "rule": "Break a rule or fail a task = eliminated (stylized, no gore)"
+  },
+  "season1": [
+    {
+      "id": "ddakji",
+      "name": "Ddakji (Recruitment)",
+      "rules": [
+        "Throw your paper tile to flip the opponent tile",
+        "Lose: slap or pay",
+        "Win: invitation card"
+      ],
+      "playable": "timing power bar, flip 3"
+    },
+    {
+      "id": "rlgl",
+      "name": "Red Light, Green Light",
+      "time_seconds": 300,
+      "start": 456,
+      "eliminated": 255,
+      "survivors": 201,
+      "vote_after": "majority stops, later 187 return",
+      "rules": [
+        "Move on Green Light",
+        "Freeze on Red Light, doll eye sensor detects movement",
+        "Cross finish line before time"
+      ],
+      "playable": "FULL LOOP"
+    },
+    {
+      "id": "dalgona",
+      "name": "Dalgona / Honeycomb",
+      "time_seconds": 600,
+      "start": 187,
+      "eliminated": 79,
+      "survivors": 108,
+      "shapes": [
+        "circle",
+        "triangle",
+        "star",
+        "umbrella"
+      ],
+      "rules": [
+        "Carve shape with needle",
+        "Crack or timeout = eliminated"
+      ],
+      "playable": "hold/release carve + crack meter"
+    },
+    {
+      "id": "night_fight",
+      "name": "Special Game: Night Fight",
+      "official": false,
+      "survivors_before_tug": 80,
+      "playable": "story note only"
+    },
+    {
+      "id": "tug",
+      "name": "Tug of War",
+      "team_size": 10,
+      "survivors_after": 40,
+      "then": 39,
+      "rules": [
+        "10-player teams on high platforms",
+        "Losing team falls",
+        "Strategy and timing matter"
+      ],
+      "playable": "rhythm mash pull"
+    },
+    {
+      "id": "marbles",
+      "name": "Marbles",
+      "time_seconds": 1800,
+      "marbles_each": 10,
+      "survivors_after": 17,
+      "rules": [
+        "Choose your partner",
+        "Agree your own marble game",
+        "Win all partner marbles",
+        "No direct violence",
+        "One player without partner advances"
+      ],
+      "playable": "odd/even guess, 10 vs 10"
+    },
+    {
+      "id": "glass",
+      "name": "Glass Stepping Stones",
+      "time_seconds": 960,
+      "players": 16,
+      "pairs": 18,
+      "finalists": [
+        "Gi-hun",
+        "Sang-woo",
+        "Sae-byeok"
+      ],
+      "rules": [
+        "Choose order number 1-16",
+        "One tempered panel holds weight, one normal glass breaks"
+      ],
+      "playable": "A/D choose, 18 pairs"
+    },
+    {
+      "id": "final",
+      "name": "Squid Game Final",
+      "rules": [
+        "Attacker hops on one foot, then two feet after line",
+        "Attacker steps on squid head = win",
+        "Defender pushes attacker out = win",
+        "Out of bounds = eliminated"
+      ],
+      "playable": "cross court, defender chase"
+    }
+  ],
+  "season2": [
+    {
+      "id": "bread_lottery",
+      "name": "Bread and Lottery",
+      "rules": [
+        "Choose bread or lottery ticket"
+      ],
+      "playable": "E/Q choice"
+    },
+    {
+      "id": "rps_minus_one",
+      "name": "Rock Paper Scissors Minus One",
+      "rules": [
+        "Show two hands, remove one on command",
+        "Lose = roulette risk"
+      ],
+      "playable": "E/Q keep hand"
+    },
+    {
+      "id": "roulette",
+      "name": "Russian Roulette",
+      "rules": [
+        "One bullet, spin-or-not decision"
+      ],
+      "playable": "non-graphic chance choice"
+    },
+    {
+      "id": "vote_rule",
+      "name": "Vote after every game",
+      "O": "continue",
+      "X": "stop and share prize",
+      "rule": "majority decides"
+    },
+    {
+      "id": "rlgl2",
+      "name": "Red Light, Green Light (S2)",
+      "time_seconds": 300,
+      "eliminated": 91,
+      "playable": "same full loop"
+    },
+    {
+      "id": "pentathlon",
+      "name": "Six-Legged Pentathlon",
+      "team_size": 5,
+      "time_seconds": 300,
+      "survivors_after": 255,
+      "stations": [
+        "Ddakji",
+        "Flying Stone / Biseokchigi",
+        "Gonggi (5 stones)",
+        "Spinning Top / Paengi",
+        "Jegi x5 kicks"
+      ],
+      "playable": "5 sequential timing stations"
+    },
+    {
+      "id": "mingle",
+      "name": "Mingle",
+      "numbers": [
+        10,
+        4,
+        3,
+        6,
+        2
+      ],
+      "survivors_after": 100,
+      "rules": [
+        "Music stops, number announced",
+        "Form exact group, enter room, lock door",
+        "Wrong count or outside = eliminated"
+      ],
+      "playable": "invite exact number + lock"
+    },
+    {
+      "id": "rebellion",
+      "name": "Special Game + Rebellion",
+      "official": false,
+      "note": "O/X tie, night fight, rebellion fails; only 3 official arena games complete in S2",
+      "playable": "story note only"
+    }
+  ],
+  "controls": {
+    "move": "WASD",
+    "look": "Mouse",
+    "sprint": "Shift",
+    "jump": "Space",
+    "action": "E",
+    "alt": "Q",
+    "vote": "O / X",
+    "menu": "Esc",
+    "graphics": "F2 Low/Medium/High/Ultra"
+  },
+  "graphics": {
+    "default": "Low (720p-friendly, Lumen/Nanite/ray tracing off, ~59 visible NPCs, 456 simulated)",
+    "scale_up": "F2 in game or editor scalability settings; Ultra for strong GPU / PS5-class (PS5 build needs Sony dev registration + devkit)"
+  },
+  "audio": "Original TTS announcer + procedural SFX/music. No Netflix audio, logo, actor likeness or copied music."
+}
